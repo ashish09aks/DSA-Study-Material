@@ -1,5 +1,3 @@
-- [Roadmap Sheet](https://docs.google.com/spreadsheets/d/133mPyXA-dGDM94rTUFvJmdR6Cz5MyoEyykJcR1s5MBs/edit?usp=sharing)
-
 # Guideline for Problem Solving (DSA & Competitive Programming)
 
 A practical guide on **how to practice**: how to attack a problem, how long to struggle, what to do when you are stuck, and how to turn every problem into a lesson.
